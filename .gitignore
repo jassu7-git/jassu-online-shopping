@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Database
+*.sqlite3
+
+# React
+node_modules/
+dist/
+
+# Media
+media/
+
+# VS Code
+.vscode/
+
+# Testing
+.pytest_cache/
+.coverage

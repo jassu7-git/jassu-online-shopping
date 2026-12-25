@@ -1,0 +1,24 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Django
+staticfiles/
+media/
+
+# Database
+*.sqlite3
+
+# Node
+node_modules/
+dist/
+
+# IDE
+.vscode/
